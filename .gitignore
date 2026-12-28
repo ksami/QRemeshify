@@ -11,3 +11,4 @@ run.bat
 *.dylib
 *.so
 *.xcf
+*.swp
